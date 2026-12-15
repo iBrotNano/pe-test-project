@@ -10,7 +10,7 @@
 - [x] `/prepare`
 - [x] `/do-requirement-engineering`
 - [x] `/split-issue`
-- [ ] `/design-architecture`
+- [x] `/design-architecture`
 - [ ] `/create-spec`
 - [ ] `/define-bdd-tests`
 - [ ] Update the dependencies
