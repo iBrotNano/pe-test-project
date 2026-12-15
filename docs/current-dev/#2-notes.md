@@ -8,8 +8,8 @@
 ### :clipboard: TODOs
 
 - [x] `/prepare`
-- [ ] `/do-requirement-engineering`
-- [ ] `/split-issue`
+- [x] `/do-requirement-engineering`
+- [x] `/split-issue`
 - [ ] `/design-architecture`
 - [ ] `/create-spec`
 - [ ] `/define-bdd-tests`
