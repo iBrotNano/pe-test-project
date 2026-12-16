@@ -11,7 +11,7 @@
 - [x] `/do-requirement-engineering`
 - [x] `/split-issue`
 - [x] `/design-architecture`
-- [ ] `/create-spec`
+- [x] `/create-spec`
 - [ ] `/define-bdd-tests`
 - [ ] Update the dependencies
 - [ ] Document the updated dependencies in CHANGELOG.md
